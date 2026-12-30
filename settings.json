@@ -6,7 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "tsukoyomi.play.hosting",
+    "ip": "mcfriendfun.aternos.me",
+    "port": 28898,
     "version": "1.20.1",
     "try-creative": false
   },
